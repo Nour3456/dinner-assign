@@ -1,0 +1,52 @@
+.navbar-nav {
+  margin-left: auto;
+  margin-right: 100px;
+}
+.nav-link {
+  font-size: 1.25rem;
+}
+
+.nav-link .fa-solid {
+  color: oklch(44.6% 0.03 256.802);
+}
+
+button:hover {
+  background-color: #ffd6a7 !important;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+  color: #f54a00;
+  background-color: transparent;
+}
+.nav-link {
+  color: #6a7282;
+  font-weight: 600;
+  font-size: 1rem;
+}
+.nav {
+  --bs-nav-link-color: #364153;
+  --bs-nav-link-hover-color: #364153;
+}
+
+.fa-solid.fa-list-check {
+  color: #f54900;
+  margin: 5px;
+}
+
+.nav-link.custom-tab.active {
+  border: none !important;
+  border-bottom: 3px solid #ff5722 !important;
+  border-radius: 0 !important;
+  font-weight: 700;
+}
+
+.nav-link {
+  border: none !important;
+  border-bottom: 4px solid transparent !important;
+  font-size: 0.95rem;
+  padding-bottom: 10px !important;
+}
+.nav-link i {
+  margin: 5px;
+}

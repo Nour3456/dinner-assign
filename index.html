@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>What's For Dinner</title>
+</head>
+
+<body style="background-color: #FFF8EC !important;">
+    <nav class="navbar navbar-expand-lg bg-white" style="border-bottom: 3px solid #e5e5e5;">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" style="margin-left: 90px;" href="#">
+                <div class="rounded-circle bg-danger bg-gradient text-white d-flex justify-content-center align-items-center"
+                    style="width: 40px; height: 40px; background: linear-gradient(135deg, #ff4e00, #ec9f05) !important; box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);">
+                    <i class="fa-solid fa-utensils" style="font-size: 1.25rem;"></i>
+                </div>
+                <div class="ms-3 d-flex flex-column justify-content-center">
+                    <h1 class="fs-4 fw-bold mb-0" style="color: oklch(21% .034 264.665);">What's For Dinner</h1>
+                    <p class="mb-0" style="font-size: .875rem; color:oklch(55.1% .027 264.364)">Your daily meal
+                        inspiration</p>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav d-flex align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">
+                            <i class="fa-solid fa-bookmark"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="fa-solid fa-gear"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">
+                            <img src="./images/avatar-4.jpg" alt="Avatar" class="rounded-circle" width="40" height="40"
+                                style="border: 2px solid oklch(83.7% .128 66.29);">
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+        <div class="row bg-white overflow-hidden rounded-4 g-0 w-100 shadow-lg" style="min-width: 550px;">
+            <div class="col-12 col-md-6 position-relative d-flex flex-column align-items-stretch"
+                style="min-height: 550px;">
+                <div class="position-absolute rounded-pill bg-white top-0 start-0 py-2 px-3 m-3" style="z-index: 10;">
+                    <span style="color: #FDC700;"><i class="fa-solid fa-star"></i></span>
+                    <span style="font-weight: 600; font-size: 1rem;" id="recipe-rating">4.5</span>
+                    <span style="font-size: .875rem; color: oklch(55.1% .027 264.364);" id="recipe-reviews">(189
+                        reviews)</span>
+                </div>
+                <img id="recipe-image" src="./images/caprese.avif" alt="Recipe"
+                    class="w-100 object-fit-cover h-100">
+                <div class="position-absolute bottom-0 start-50 translate-middle-x w-100 p-3" style="z-index: 10;">
+                    <div class="bg-white rounded-4 d-flex justify-content-around align-items-center py-3">
+                        <div class="d-flex flex-column align-items-center text-center">
+                            <span style="color: #FF6900; font-size: 1.5rem"><i class="fa-solid fa-clock"></i></span>
+                            <span style="font-size: .875rem; color: oklch(55.1% .027 264.364);">Prep Time</span>
+                            <span id="recipe-prep-time"
+                                style="font-size: 1rem; font-weight: 700; color: oklch(21% .034 264.665);">10
+                                min</span>
+                        </div>
+                        <div class="d-flex flex-column align-items-center text-center">
+                            <span style="color: #FB2C36; font-size: 1.5rem;"><i
+                                    class="fa-solid fa-fire-burner"></i></span>
+                            <span style="font-size: .875rem; color: oklch(55.1% .027 264.364);">Cook Time</span>
+                            <span id="recipe-cook-time"
+                                style="font-size: 1rem; font-weight: 700; color: oklch(21% .034 264.665);">5
+                                min</span>
+                        </div>
+                        <div class="d-flex flex-column align-items-center text-center">
+                            <span style="color: #2B7FFF; font-size: 1.5rem;"><i class="fa-solid fa-users"></i></span>
+                            <span style="font-size: .875rem; color: oklch(55.1% .027 264.364);">Servings</span>
+                            <span id="recipe-servings"
+                                style="font-size: 1rem; font-weight: 700; color: oklch(21% .034 264.665);">2
+                                people</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-12 col-md-6 d-flex flex-column bg-white justify-content-between p-4 p-lg-5">
+                <div>
+                    <div class="d-flex gap-2 mb-3">
+                        <span id="recipe-difficulty"
+                            class="badge bg-success-subtle text-success rounded-pill px-3 py-1"
+                            style="font-size: 0.75rem; font-weight: 600;">Easy</span>
+                        <span id="recipe-cuisine"
+                            class="badge bg-primary-subtle text-primary rounded-pill px-3 py-1"
+                            style="font-size: 0.75rem; font-weight: 600;">Italian</span>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h3 class="fw-bolder fs-2 m-0" id="recipe-title">Caprese Sandwich</h3>
+                        <div class="d-flex gap-2">
+                            <button class="btn rounded-3"
+                                style="color: #F54900; padding: 9px 11px; background-color:#FFF8EC; border: transparent; font-size: 1.25rem;">
+                                <i class="fa-solid fa-bookmark"></i>
+                            </button>
+                            <button class="btn rounded-3"
+                                style="color: #F54900; padding: 9px 11px; background-color:#FFF8EC; border: transparent; font-size: 1.25rem;">
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <p style="font-size: 1.125rem; color: oklch(44.6% .03 256.802);" id="recipe-description">Fresh
+                        Italian sandwich with mozzarella, tomato, and basil</p>
+
+                    <!-- Tabs Navigation -->
+                    <nav class="nav nav-pills d-flex flex-row justify-content-between border-bottom pb-2 mb-4"
+                        id="recipe-tabs" role="tablist">
+                        <button
+                            class="flex-fill text-center nav-link active custom-tab py-2 px-1 text-nowrap border-0 bg-transparent"
+                            id="tab-ingredients" data-bs-toggle="pill" data-bs-target="#content-ingredients"
+                            type="button" role="tab" aria-selected="true">
+                            <i class="fa-solid fa-list-check me-1"></i>Ingredients
+                        </button>
+                        <button
+                            class="flex-fill text-center nav-link text-muted py-2 px-1 text-nowrap border-0 bg-transparent"
+                            id="tab-instructions" data-bs-toggle="pill" data-bs-target="#content-instructions"
+                            type="button" role="tab" aria-selected="false">
+                            <i class="fa-solid fa-book-open me-1"></i>Instructions
+                        </button>
+                        <button
+                            class="flex-fill text-center nav-link text-muted py-2 px-1 text-nowrap border-0 bg-transparent"
+                            id="tab-nutrition" data-bs-toggle="pill" data-bs-target="#content-nutrition"
+                            type="button" role="tab" aria-selected="false">
+                            <i class="fa-solid fa-chart-pie me-1"></i>Nutrition
+                        </button>
+                        <button
+                            class="flex-fill text-center nav-link text-muted py-2 px-1 text-nowrap border-0 bg-transparent"
+                            id="tab-tips" data-bs-toggle="pill" data-bs-target="#content-tips"
+                            type="button" role="tab" aria-selected="false">
+                            <i class="fa-solid fa-lightbulb me-1"></i>Chef's Tips
+                        </button>
+                    </nav>
+
+                    <!-- Tabs Content -->
+                    <div class="tab-content mt-4" id="recipe-tabs-content">
+
+                        <!-- INGREDIENTS -->
+                        <div class="tab-pane fade show active" id="content-ingredients" role="tabpanel"
+                            aria-labelledby="tab-ingredients">
+                            <div class="p-4 rounded-4" style="background-color: #FFF8EC;">
+                                <div class="d-flex flex-column gap-3" id="ingredients-list"></div>
+                            </div>
+                        </div>
+
+                        <!-- INSTRUCTIONS -->
+                        <div class="tab-pane fade" id="content-instructions" role="tabpanel"
+                            aria-labelledby="tab-instructions">
+                            <div class="p-4 rounded-4" style="background-color: #FFF8EC;">
+                                <div class="d-flex flex-column gap-3" id="instructions-list"></div>
+                            </div>
+                        </div>
+
+                        <!-- NUTRITION -->
+                        <div class="tab-pane fade" id="content-nutrition" role="tabpanel"
+                            aria-labelledby="tab-nutrition">
+                            <div id="nutrition-list"></div>
+                        </div>
+
+                        <!-- CHEF'S TIPS -->
+                        <div class="tab-pane fade" id="content-tips" role="tabpanel"
+                            aria-labelledby="tab-tips">
+                            <div class="d-flex flex-column gap-3" id="chef-tips-list"></div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <hr class="my-4" style="border: 0; border-top: 1px solid #e0e0e0; opacity: 1;">
+                    <button id="try-another-btn"
+                        class="btn w-100 py-3 rounded-4 text-white fw-bold shadow-sm d-flex align-items-center justify-content-center gap-2"
+                        style="background: linear-gradient(to right, #FF5722, #d21a1a); border: none; font-size: 1rem;">
+                        <i class="fa-solid fa-rotate"></i> Try Another Recipe
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
